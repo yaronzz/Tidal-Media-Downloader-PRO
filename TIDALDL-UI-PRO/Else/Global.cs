@@ -15,10 +15,9 @@ namespace TIDALDL_UI.Else
         public static LoginKey AccessKey { get; set; }
 
         //Path
-        public static string PATH_BASE = SystemHelper.GetUserFolders().PersonalPath + "\\Tidal-gui\\";
-        public static string PATH_SETTINGS = PATH_BASE + "data\\settings.json";
-        public static string PATH_USERSETTINGS = PATH_BASE + "data\\usersettings.json";
-        public static string PATH_UPDATE = PATH_BASE + "update\\";
+        public static string PATH_SETTINGS = "data\\settings.json";
+        public static string PATH_USERSETTINGS = "data\\usersettings.json";
+        public static string PATH_UPDATE = "update\\";
         public static string PATH_UPDATEBAT = PATH_UPDATE + "update.bat";
 
         //url
@@ -33,7 +32,7 @@ namespace TIDALDL_UI.Else
         public static string NAME_GITHUB_PROJECT = "Tidal-Media-Downloader-PRO";
         public static string NAME_GITHUB_FILE = "tidal-gui.exe";
         public static string KEY_BASE = "fa^8jk@j9d";
-            
+
         //Token
         public static string TOKEN_MAIN = "MainToken";
         public static string TOKEN_LOGIN = "LoginToken";
